@@ -7,3 +7,4 @@ Online at https://grachtje.ehcrea.com
 - Privacy policy: privacy.html
 
 Questions or bug reports: [open an issue](https://github.com/ehcrea/grachtje-site/issues).
+- Home page in twelve languages, one folder per language
